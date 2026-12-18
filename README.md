@@ -79,7 +79,7 @@ The full pipeline — standard Frangi → local normalization → weighted domin
 
 ## Interactive Demo
 
-Try the filter in your browser — no installation needed: **[Live Demo](https://carefulCamel61097.github.io/improved-frangi-filter/)**
+Try the filter in your browser — no installation needed: **[Live Demo](https://thabiso-epema.github.io/improved-frangi-filter/)**
 
 Upload any angiography image and see the standard Frangi, + local normalization, and + weighted dominant scale results side by side.
 
